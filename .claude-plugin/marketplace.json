@@ -3,7 +3,8 @@
   "description": "Catch up on what another coding agent (Claude Code, Antigravity, Codex, OpenCode, Gemini CLI) has been doing in your workspace by reading its compacted transcripts, memory notes, and git state.",
   "version": "0.1.0",
   "owner": {
-    "name": "kevin"
+    "name": "Kevin",
+    "email": "kevindrm0@gmail.com"
   },
   "plugins": [
     {

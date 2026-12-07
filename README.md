@@ -1,8 +1,10 @@
 # catch-up-agent
 
+> You disloyal bastard. I know you've got a few mistresses (agents) in your pocket that you freely switch between at any moment.
+
 An installable cross-agent skill that lets any coding agent catch up on what another coding agent has been doing in your workspace — by reading its actual session transcripts, compacted summaries, and memory notes instead of guessing from `git log`.
 
-When you switch between **Claude Code**, **Antigravity**, **Codex**, **OpenCode**, or **Gemini CLI**, `git log` misses half the story: deploys that already ran, release builds already cut, device/emulator findings, dead ends, and decisions made in chat. `catch-up-agent` gives your active agent a zero-dependency reader (`catchup.py`) and a crisp handoff protocol.
+When you jump between **Claude Code**, **Antigravity**, **Codex**, **OpenCode**, or **Gemini CLI**, `git log` misses half the story: deploys that already ran, builds already cut, runtime findings, dead ends, and decisions made in chat. `catch-up-agent` bundles a zero-dependency transcript reader (`catchup.py`) and a structured handoff protocol so the next agent picks up right where the last one left off.
 
 ## Supported Agents
 
@@ -19,13 +21,13 @@ When you switch between **Claude Code**, **Antigravity**, **Codex**, **OpenCode*
 ### Option 1: Agent Skills CLI (`skills.sh`)
 
 ```bash
-npx skills add <owner>/catch-up-agent
+npx skills add kevintherm/catch-up-agent
 ```
 
 ### Option 2: Local symlink installer (all detected agents at once)
 
 ```bash
-git clone https://github.com/<owner>/catch-up-agent.git
+git clone https://github.com/kevintherm/catch-up-agent.git
 cd catch-up-agent
 ./install.sh          # links into detected ~/.agents, ~/.claude, ~/.codex, ~/.gemini, ~/.config/opencode
 ./install.sh --all    # creates and links into every supported agent skills dir
