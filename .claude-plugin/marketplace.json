@@ -1,0 +1,20 @@
+{
+  "name": "catch-up-agent",
+  "description": "Catch up on what another coding agent (Claude Code, Antigravity, Codex, OpenCode, Gemini CLI) has been doing in your workspace by reading its compacted transcripts, memory notes, and git state.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "kevin"
+  },
+  "plugins": [
+    {
+      "name": "catch-up-agent",
+      "displayName": "Catch Up Agent",
+      "description": "Cross-agent session handoff skill for Claude Code, Antigravity, Codex, OpenCode, and Gemini CLI.",
+      "source": "./",
+      "category": "productivity",
+      "skills": [
+        "./skills/catch-up-agent"
+      ]
+    }
+  ]
+}

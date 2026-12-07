@@ -1,0 +1,8 @@
+{
+  "name": "catch-up-agent",
+  "version": "0.1.0",
+  "description": "Catch up on what another coding agent (Claude Code, Antigravity, Codex, OpenCode, Gemini CLI) has been doing in your workspace.",
+  "skills": [
+    "./skills/catch-up-agent"
+  ]
+}
