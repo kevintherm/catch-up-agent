@@ -1,10 +1,22 @@
 # catch-up-agent
 
-> You disloyal bastard. I know you've got a few mistresses (agents) in your pocket that you freely switch between at any moment.
-
 An installable cross-agent skill that lets any coding agent catch up on what another coding agent has been doing in your workspace — by reading its actual session transcripts, compacted summaries, and memory notes instead of guessing from `git log`.
 
 When you jump between **Claude Code**, **Antigravity**, **Codex**, **OpenCode**, or **Gemini CLI**, `git log` misses half the story: deploys that already ran, builds already cut, runtime findings, dead ends, and decisions made in chat. `catch-up-agent` bundles a zero-dependency transcript reader (`catchup.py`) and a structured handoff protocol so the next agent picks up right where the last one left off.
+
+## A lightweight handoff
+
+Switch coding agents without switching apps. `catch-up-agent` is a single skill, so you keep your current terminal or IDE.
+
+If you want a full control plane with its own interface and remote access, use something like [T3 Code](https://github.com/pingdotgg/t3code). If you only need the next agent to catch up, install this.
+
+**Example:** Claude Code spends the morning on a bug, rules out one fix, and you hit your usage limit. Open Codex in the same folder and ask:
+
+```
+Catch up with what Claude has been doing
+```
+
+Codex reads the earlier session, so it can see what was already tried.
 
 ## Supported Agents
 
